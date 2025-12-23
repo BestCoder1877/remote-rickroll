@@ -1,0 +1,5 @@
+dist
+build
+url/dist
+url/build
+*.spec
